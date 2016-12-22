@@ -60,7 +60,7 @@
 `sudo gedit /etc/NetworkManager/NetworkManager.conf`
 
 comment out the following line:
-#dns=dnsmasq
+> #dns=dnsmasq
 `sudo restart network-manager`
 
 Now the /etc/resolv.conf should have correct dns addresses. Use these to configure the docker DNS
